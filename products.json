@@ -1,0 +1,8 @@
+[
+    { "name": "Laptop Stand", "price": "$29","image": "images/laptopstand.jpg" },
+    { "name": "Gaming Mouse", "price": "$179" ,"image": "images/gamingmouse.jpg"},
+    { "name": "Mobile", "price": "$920", "image": "images/mobile1.jpg" },
+    { "name": "Smartwatch", "price": "$299" , "image": "images/smartwatch.jpg"},
+    { "name": "Wireless Headphone", "price": "$199" , "image": "images/wireless.jpg"},
+    { "name": "Washing Machine", "price": "$499" , "image": "images/washMach.png"}
+]
